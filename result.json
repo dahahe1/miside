@@ -1,0 +1,14 @@
+{
+ "repo": "dahahe1/miside",
+ "home": "022179ec3c9ba8f58f25a1338cd72b55ae3adcc3",
+ "entry": "https://cdn.jsdelivr.net/gh/dahahe1/miside@022179ec3c9ba8f58f25a1338cd72b55ae3adcc3/index.html",
+ "shards": {
+  "s00": "022179ec3c9ba8f58f25a1338cd72b55ae3adcc3",
+  "s01": "841131a71d5f8b80ffde494a2730bfdcd05cd7b7",
+  "s02": "0258001ac1bcf506afa1626699d61935d309f931",
+  "s03": "26e94735171d300dd670002150cf1ad8f60e81f0",
+  "s04": "6a9fa359c58c01ad3b44833b3226a8fd1f770630"
+ },
+ "bytes": 173096803,
+ "plan": "0c746b0bf48d816464609dd153a8e7667e38c4b99137fc81c6547af4dd095b92"
+}
