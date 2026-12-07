@@ -1,0 +1,12 @@
+{
+  "repo": "dahahe1/miside",
+  "tagPrefix": "s",
+  "sources": [ { "github": "web-ports/miside", "ref": "main" } ],
+  "patch": {
+    "index.html": [
+      ["<base href=\"https://cdn.jsdelivr.net/gh/web-ports/miside@main/\">", ""]
+    ]
+  },
+  "pages": ["index.html"],
+  "home": ["^Build/[^/]+\\.(js|json)$", "^TemplateData/"]
+}
